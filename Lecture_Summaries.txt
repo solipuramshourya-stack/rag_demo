@@ -1,0 +1,162 @@
+### CPSC_1710_Week_0.pdf
+### Introduction to AI Applications (Week 0)
+
+**Course Overview:**
+- Course Title: CPSC 1710 / MGT 695 - Introduction to AI Applications
+- Instructor: Xiuye (Sue) Chen, PhD
+- Inspiration: The course starts by paralleling magical elements from the "Harry Potter" series with real-world AI technologies, emphasizing the perception of advanced technology as magical.
+
+**Magic vs. Technology:**
+- **Instantaneous Communication:** Related to real-time messaging and video calls.
+- **Magical Creatures:** Compared to AI-driven robotics and virtual assistants.
+- **The Pensieve:** Linked to AI and VR memory visualization technologies.
+- **Polyjuice Potion:** Likened to deepfake technology.
+- **Room of Requirement:** Associated with smart environments and IoT.
+- **Other Comparisons:**
+  - Spellcasting: Voice-activated controls and gesture recognition.
+  - Marauder’s Map: GPS and real-time tracking.
+  - Automated Quills: Natural Language Processing (NLP).
+  - Magical Transportation: Remote meetings.
+  - Holographic Displays: Engaged with AI-generated avatars.
+  - Sorting Hat: Mirrors AI-driven personality assessments and recommendation systems.
+
+**The State of AI:**
+- The course discusses the Turing Test, with references to the history and evolution of AI applications like GANs and StyleGAN for image generation.
+- Highlights significant AI advancements like text-to-image tools including DALL·E, and mentions text-to-text AI applications as demonstrated by a recent prize-winning author admitting usage of AI-generated content.
+
+**AI in Media and Creativity:**
+- Quotes depict contemporary perspectives on AI usage, emphasizing the balance between AI handling mundane tasks versus creating art.
+- **Text-to-Image and Text-to-Text Generation:**
+  - Examples include AI-generated portraits and portions of literary work.
+  
+**Future Directions:**
+- **Embodied AI & Creative Models:** Embodied AI is explored via "Helix" by figure.ai; video-from-text models e.g., "Sora" by OpenAI demonstrate advanced AI capabilities.
+- **General AI Limitations:** Discussion on AI's limitations, such as hallucinations and token-based comprehension by LLMs (Large Language Models).
+
+**Philosophical Reflections:**
+- Quotes from Arthur C. Clarke and others frame discussions about the nature of technology and its indistinguishable properties from magic in advanced forms. 
+
+The lecture establishes a whimsical yet critical foundation for exploring AI, integrating familiar fictional concepts with technological realities, and outlines future explorations into the societal and ethical implications of AI development.
+## AI and Competitions
+
+### AI Achievements
+- In 2024, DeepMind's AI "AlphaProof" and "AlphaGeometry 2" solved Math Olympiad problems at a silver-medal level.
+- In 2025, OpenAI models competed in the IMO, achieving gold-level scores via informal proofs.
+
+## Course Overview: CPSC 1710 / MGT 695
+
+### Introduction to AI Applications
+- The course introduces core AI concepts, including machine learning and ethical considerations.
+- Students will explore text, image, and table processing, build and refine models, and complete a final project.
+
+### Course Objectives
+- Explain AI fundamentals.
+- Work with AI tools.
+- Recognize AI's ethical implications.
+- Develop a final project on a meaningful problem.
+
+### Prerequisites
+- Introductory coding and high school-level math are required.
+- CS50 or equivalent courses are recommended for foundational skills.
+
+## Resources and Material
+
+### Learning Resources
+- **Deep Learning Textbook:** FastAI's MOOC and ebook.
+- **Further Reading:** Generative Deep Learning, The Hundred-Page Machine Learning Book, Introduction to Machine Learning with Python, and AI: A Modern Approach.
+
+### Traditional Resources
+- Links to additional courses and classic ML textbooks are provided for supplementary learning.
+
+## Discussion and Reflection
+
+### Engaging Students
+- A motivational song, "Why are you here?" prompts students to reflect on their reasons for studying AI and their future aspirations in the field.
+
+### Future of AI
+- The course considers the potential evolution of AI applications, asking, "Are you ready for the future of AI?"
+
+## Mathematics Refresher
+
+### Math Fundamentals
+- Refresher on mathematical concepts such as L1 and L2 norms in one-dimensional space.
+### Course Overview
+- **Title and Course Codes**: Yale University | CPSC 1710 / MGT 695 | 2025
+- **Theme**: Mathematics as a language for abstractions; focus on imagination in learning.
+- **Inspirational Quote**: “Logic will get you from A to B. Imagination will take you everywhere.” – Albert Einstein.
+
+### Prerequisites
+- **Coding**: Introductory coding skills required, with CS50 (CPSC 100) or equivalent being recommended.
+- **Mathematics**: High school level math proficiency expected.
+- **Recommended Reading**: Michael Nielsen’s book for those interested in deeper mathematical concepts, but not required.
+
+### Coding Prerequisites Examples
+- **Practical Exercises**:
+  - **Gradebook Cap**: Ensure percentages remain between 0-100.
+  - **Espresso Safety**: Control latte shots between 0-4.
+  - **Gym Counter**: Maintain occupancy between 0 and 300.
+- **Code Example**: Demonstrates conditional logic to clip values within a certain range using pseudo-code.
+
+### Course Tools
+- **Jupyter Notebook**: Used for coding activities and assignments.
+- **AI Policy**:
+  - Encourages using AI for learning purposes.
+  - Clarity platform: An AI chatbot specific to Yale, ensuring data privacy and limited use by Yale community only.
+
+### Academic Integrity and Learning Approach
+- **Policy**: Stress on genuine learning and transparent work ethic.
+- **AI Usage**: Allowed, but with clear boundaries; responsibility on students to recognize AI contributions.
+- **Assignments and Grading**:
+  - Quizzes: 10%
+  - Homework: 35%
+  - Midterm: 10%
+  - Final Project: 25%
+  - Final Exam: 25%
+  - Bonus for class participation.
+
+### Support and Resources
+- **Teaching Support**:
+  - Office hours with teaching fellows.
+  - Ed Discussion Forum and hands-on lab sessions available.
+  - Review sessions and instructor availability for support.
+
+### Weekly Schedule
+- **Weeks 0-1**: Introduction to Deep Learning
+- **Weeks 2-3**: Machine Learning Fundamentals
+- **Weeks 4-5**: Language Models
+- **Week 6**: Midterm
+- **Weeks 7-8**: Computer Vision
+- **Weeks 9-10**: Foundation Models and GenAI
+- **Weeks 11-12**: AI Applications and Ethics with Guest Lecture
+- **Week 13**: Final Project Presentations
+- **Week 14**: Final Exam
+
+### Labs
+- **Lab Topics**:
+  - Lab 1: Introduction and setup.
+  - Lab 2: Text-To-Speech processing.
+  - Lab 3: Creating media workflows from slides.
+  - Lab 4: Building a Text Generator.
+  - Lab 5: Training a small Language Model.
+  - Lab 6: Applications in computer vision.
+  - Lab 7-8: Optimizing Language Learning Models, focusing on engineering and fine-tuning.
+
+This comprehensive structure is designed to balance technical skills with creativity and ethical understanding in AI and deep learning.
+**Topic: Retrieval-Augmented Generation (RAG) - Final Project Workshop**
+
+**Textual Description:**
+- This workshop focuses on the final projects related to Retrieval-Augmented Generation (RAG), an approach that combines information retrieval with natural language generation to enhance the performance of language models.
+  
+- Key components likely covered in the workshop include:
+  - Overview of RAG’s structure and functionality.
+  - Best practices for implementing RAG within projects.
+  - Guidance on optimizing retrieval mechanisms.
+  - Methods for improving generation quality through effective data integration.
+
+**Visual Description:**
+- Slide content may include flowcharts illustrating how RAG integrates retrieval processes with generation components.
+- Diagrams showing the workflow of a typical RAG system from data input to output.
+- Screenshots or examples of project implementations demonstrating RAG applications.
+- Graphs or tables comparing RAG performance metrics with other models.
+
+Overall, the workshop aims to equip participants with knowledge and skills to effectively use RAG in their final projects, ensuring they understand both the theoretical and practical aspects.

@@ -1,0 +1,17 @@
+import ollama
+
+# Send a prompt to the local TinyLlama model
+response = ollama.chat(
+    model='tinyllama',
+    messages=[{'role': 'user', 'content': 'Write a short haiku about artificial intelligence.'}]
+)
+
+print(response['message']['content'])
+
+# one more exploration
+response2 = ollama.chat(
+    model='tinyllama',
+    messages=[{'role': 'user', 'content': 'Explain what transformers are in simple terms.'}]
+)
+
+print(response2['message']['content'])
