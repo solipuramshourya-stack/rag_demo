@@ -1,0 +1,690 @@
+### Lecture 3.pdf
+**Lecture 3: Project Management Model**
+**Professor Zhen Lian, MGT 809 Advanced Business Analytics**
+
+---
+
+### Announcements
+
+- **Homework 1** is due Monday at 5:00 pm EST via Canvas. 
+  - Submit an Excel file with one question per tab, including Solver solutions. 
+  - Python/R submissions are also accepted; upload code and documentation.
+  - Partial credit available.
+  
+- **TA Office Hours**:
+  - Thursday 4 pm – 5 pm, in-person. 
+  - More information on TA contact is available in the Canvas syllabus.
+
+- Attendance will now be taken via self-reporting QR code. Submitting for others is against conduct rules.
+
+- A folder titled "Airline extension" is available on Canvas for extra study material (not required for the homework).
+
+---
+
+### Case Example: Olan Builders Inc.
+
+- **Project Overview**: Olan Builders plans to construct a building in New Haven, which involves several tasks that have dependencies on each other.
+  
+- **Objective**: Determine the fastest timeline for construction, allowing subcontractors to schedule tasks efficiently and understand postponement allowances without affecting the project deadline.
+
+---
+
+### Example: Task Data for Olan Builders
+
+| Task | Description                    | Preceding Tasks | Duration (days) |
+|------|--------------------------------|------------------|------------------|
+| A    | Order materials                | -                | 3                |
+| B    | Obtain labor                   | -                | 5                |
+| C    | Excavate                       | -                | 6                |
+| D    | Pour foundation                | C                | 8                |
+| E    | Receive materials              | A                | 6                |
+| F    | Frame structure                | B, D, E          | 32               |
+| G    | Install plumbing               | F                | 22               |
+| H    | Install electrical facilities   | F                | 11               |
+| I    | Do interior finishing          | G, H             | 16               |
+| J    | Do exterior finishing          | G                | 20               |
+| K    | Do cleanup                     | I, J             | 5                |
+
+---
+
+### Project Scheduling Models
+
+- **Immediate Predecessors**: Each activity has tasks that must be completed before it can start.
+  
+- **Immediate Successors**: Tasks that depend on the completion of an activity.
+
+- **Visual Diagram**: Create a project network diagram to illustrate dependencies:
+  1. Include each activity with its duration.
+  2. Draw arcs from predecessor to successor tasks (precedence relationships).
+  3. Include "Start" and "Finish" nodes.
+
+#### Project Network Diagram Visualization
+- Nodes represent tasks (each labeled with task name and duration).
+- Arrows demonstrate the flow and dependencies among tasks.
+  
+---
+
+### Critical Path Method
+
+- **Shadow Prices Interpretation**: An increase of one day in the duration of tasks on the critical path leads to an increase of one day in the total project completion time.
+  
+- **Critical Path**: Tasks identified on this path are essential for timely project completion and cannot experience delays.
+
+### Example: VLOOKUP Function Explanation
+
+- To find the start date of a task, use:
+  ```
+  =VLOOKUP(A19, $A$2:$F$13, 5, FALSE)
+  ```
+  - A19: Lookup value (task name)
+  - `$A$2:$F$13`: Range containing the task data
+  - `5`: Column number for the return value (e.g., Start Date)
+  - `FALSE`: Indicates that the match must be exact.
+
+---
+
+This lecture provided insights into project management through a practical example, emphasizing dependencies, scheduling, and the critical path methodology essential for managing complex, multi-faceted projects like construction. Visual tools such as the project network diagram aid in understanding activities and workflows efficiently.
+### Lecture Slide Summary: Project Management and Excel Techniques
+
+#### 1. Critical Path Method (CPM)
+- **Definition**: The critical path represents the sequence of tasks that determine the minimum completion time for a project. 
+- **Impact**: Increasing the duration of any task on the critical path will directly increase the overall project duration.
+- **Example Calculation**: 
+  - Total Time: 6 + 8 + 32 + 22 + 20 + 5 = **93 days**.
+
+#### 2. Excel Functions: VLOOKUP & INDEX(MATCH)
+- **VLOOKUP**: A function used for looking up values in tables.
+- **INDEX(MATCH)**: Offers greater flexibility and speed compared to VLOOKUP.
+- **SUMIF**: Can be used to achieve similar results as VLOOKUP in this context.
+- **Visual**: Screenshot comparing VLOOKUP and INDEX(MATCH) (no actual visual available, but typically showcases the differences in syntax and usage).
+
+#### 3. Crashing Activities in Project Management
+- **Definition**: “Crashing the Activities” involves reducing the time required for tasks, often requiring more resources which may increase costs.
+- **Formulations for Crashing Activities**:
+  - Minimize project duration without exceeding budget.
+  - Shorten duration below a specific threshold at minimal cost.
+  - Balance total project cost against benefits of faster completion.
+  
+##### Key Scenarios:
+- **Fastest Completion Scenario**:
+  - Minimum project completion time after crashing: **70 days** at a cost of **$22,000**.
+- **Crashing Budget Scenarios**:
+  - With a **$15,000 budget**:
+    - Fastest completion: **74.4 days** (no integer constraints), totaling **$15,000**.
+    - If integers are required: **75 days**, costing **$14,650**.
+
+#### 4. Cost Minimization Scenarios
+- **75 Days** Completion:
+  - Minimum crashing cost: **$14,200**.
+- **80 Days** Completion:
+  - Minimum crashing cost: **$8,100**.
+
+#### 5. Trading Off Duration and Cost
+- **Graphical Representation**: 
+  - A Pareto frontier visualizes the trade-offs between project duration and crashing costs, indicating varying client preferences (e.g., "I don’t have budget for crashing" vs. "I don’t care about costs, just minimize duration").
+
+#### 6. Total Cost Maximization
+- **Daily Security Cost**: $1,200 per day.
+- **Optimal Crashing Schedule**: 
+  - Results in **77 days** to complete, which saves **$7,800** compared to staying at 93 days.
+
+#### 7. Project Network Diagram
+- **After Crashing**: 
+  - Illustrates the critical path post-crashing (Task reductions along critical tasks result in a completion time of **77 days**).
+
+#### 8. Homework Reminder
+- **First Homework Due**: Monday @ 5:00 PM EST via Canvas submission.
+
+### Visual/Conceptual Descriptions
+- **Critical Path Diagram**: Shows interconnected tasks with durations highlighting the critical path.
+- **Pareto Frontier Chart**: Plots project duration against crashing costs, showcasing optimal balance points.
+
+This summary encapsulates key concepts and examples from the lecture, providing an overview of project management techniques and Excel functionalities relevant to project duration and cost analysis.
+
+
+### Lecture 2.pdf
+### Lecture 2: Introduction to Network Models
+**Professor Zhen Lian**  
+**Course: MGT 809 Advanced Business Analytics**
+
+---
+
+### Announcements
+- **Homework 1**: Due Monday, November 3 @ 5:00 PM EST via Canvas.
+  - Submit an Excel file with each question on a separate tab, including solved Solver models. Written answers should be easy to locate.
+  - Python/R submissions are acceptable. Include code and a document explaining your answers.
+- **TA Office Hours**: Starting next week, Thursdays (in-person) and Fridays (Zoom).
+- **Professor's Office Hours**: 
+  - Next week: Wednesday 4:15-5:15 PM (Evans 3469)
+  - Regular: Tuesday 4:15-5:15 PM (Evans 3469)
+- Reminder to register your group for the course.
+
+---
+
+### Case Example: Auto Production Problem
+**Source**: Powell and Baker, "Business Analytics: The Art of Modeling with Spreadsheets," 5th Edition.
+
+#### Problem Overview:
+- **Company**: Auto Company of America (ACA)
+- **Products**: Four types of cars (subcompact, compact, intermediate, luxury) + trucks and vans.
+- **Production Capacities**: 
+  - Total: **1.2 million vehicles/year**
+  - Subcompacts + Compacts: **620,000 cars**
+  - Intermediate + Luxury: **400,000 cars**
+  - Trucks + Vans: **275,000 cars**
+- **Marketing Strategy**: Subcompacts and compacts must form at least 50% of the product mix.
+- **Fuel Economy Standards**: Must meet average fleet requirements of at least 27 mpg.
+
+**Profit Margins, Market Demand, and Fuel Economy**:
+| Type        | Profit Margin ($/vehicle) | Market Demand (000s) | Fuel Economy (mpg) |
+|-------------|----------------------------|-----------------------|---------------------|
+| Subcompact  | 150                        | 600                   | 40                  |
+| Compact     | 225                        | 400                   | 34                  |
+| Intermediate | 250                       | 300                   | 15                  |
+| Luxury      | 500                        | 225                   | 12                  |
+| Truck       | 400                        | 325                   | 20                  |
+| Van         | 200                        | 100                   | 25                  |
+
+**Objective**: Determine optimal profit for ACA.
+
+#### Constraints
+1. **Product Mix Constraint**: 
+   \[
+   S + C \geq 0.5(S + C + I + L)
+   \]
+   Rewritten as:
+   \[
+   0.5(S + C) - 0.5(I + L) \geq 0
+   \]
+
+2. **CAFÉ Requirements Constraint**: 
+   \[
+   40S + 34C + 15I + 12L + 20T + 25V \geq 27(S + C + I + L + T + V)
+   \]
+   Simplified to:
+   \[
+   13S + 7C - 12I - 15L - 7T - 2V \geq 0
+   \]
+
+**Key Takeaway**: Non-linear constraints can often be transformed into linear ones for optimization via the Simplex method. 
+
+---
+
+### Case Example: SOM Airlines
+- **Structure**: Flights from Albuquerque, Birmingham, and Chicago through Houston.
+- **Capacity**: Each plane carries **120 passengers**; 3 planes total.
+- **Demand and Prices (OD pairs)**:
+| OD Pair | Demand | Price |
+|---------|--------|-------|
+| AB      | 100    | $105  |
+| AC      | 75     | $120  |
+| BA      | 200    | $80   |
+| BC      | 90     | $100  |
+| CA      | 100    | $120  |
+| CB      | 100    | $100  |
+
+**Objective**: Determine optimal ticket sales for each OD pair.
+
+#### Example: Sensitivity Analysis
+- **Shadow Price**: Indicates how much the objective function (revenue) would increase with one more unit of capacity or demand.
+  - Increasing demand from Birmingham to Chicago by 10 results in a revenue increase of $250 at $25 per ticket.
+
+#### Extensions to the Model
+- Inquiry on the revenue impact if one aircraft's capacity is increased to **200 seats**.
+- The optimal allocation of this additional capacity appears most beneficial for route HA-AB, yielding higher revenue.
+
+---
+
+**Conclusion**: Understanding network models is key for optimizing production and operational planning in scenarios like automotive production and airline routes, where constraints significantly influence decision-making and profitability.
+To apply a binary integer constraint in a mathematical model, particularly in operations research or optimization, the goal is to ensure that decision variables take on whole numbers rather than any fractional values. This is especially relevant when dealing with problems such as cutting stock, scheduling, or any other scenario where discrete actions are necessary.
+
+### Key Points:
+- **Binary Variables:** A binary variable is a type of decision variable that can only take on values of 0 or 1. In this context, 1 might indicate that a certain plane is used, while 0 indicates it is not.
+- **Integer Constraints:** These constraints restrict the solution to integer values. When applied to part of the model, they ensure that decisions made about resources, such as planes, are whole units rather than fractional counts.
+
+### Application Example:
+Suppose you are developing a model to optimize airline operations, where you need to decide how many planes to deploy for a flight schedule. Here's how the binary integer constraint would be structured:
+
+1. **Decision Variables:**
+   - Let \( x_i \) be a binary variable where \( x_i = 1 \) if plane \( i \) is used, and \( x_i = 0 \) if not.
+
+2. **Objective Function:**
+   - You may have an objective to maximize profit or minimize costs, which would be a function of \( x_i \).
+
+3. **Constraints:**
+   - You can implement constraints that require \( x_i \) to be an integer:
+     - \( x_i \in \{0, 1\} \, \forall i \)
+
+### Visual or Conceptual Descriptions:
+- **Graphical Representation:** A diagram may illustrate the discrete nature of planes being either operational (1) or not operational (0). For instance, circles representing planes, where filled circles indicate active planes.
+- **Decision Tree:** A decision tree could depict the choice at every node of whether to include a plane (yes/no), reinforcing the binary nature and showing potential outcomes.
+
+### Conclusion:
+Using binary integer constraints ensures no fractional usage of planes in the model, leading to more realistic and implementable operational plans. In scenarios where rounding down or up to the nearest whole number would not work, these constraints solidify the operational limits essential for decision-making.
+
+
+### Lecture 1.pdf
+### Lecture 1: Intro & Refresher on Solver
+**Professor Zhen Lian - MGT 809 Advanced Business Analytics**
+
+---
+
+#### About the Professor
+- **Academic Background:**
+  - Ph.D. in Operations
+  - Postdoctoral Data Scientist
+  - Collaborator on school schedule reform research
+
+---
+
+#### Class Structure
+- **Objective:**
+  - Practical application of Solver to solve business optimization problems.
+- **Examples:**
+  - Lunch planning case to demonstrate the workings of Solver.
+- **Key Learnings:**
+  - Building insight on Solver mechanics.
+  - Understanding the limitations of decision models.
+
+---
+
+### Announcements
+- **Office Hours:**
+  - Faculty: Wednesday 4:15 pm – 5:15 pm (ET) and Tuesday regularly.
+  - TA: Virtual and in-person sessions.
+- **Homework:**
+  - Group registration needed before the submission of Homework 1.
+  - Groups can be cross-section.
+
+---
+
+### Lunch Planning Example
+- **Scenario:**
+  - A graduate student needs to meet dietary requirements at the lowest possible cost.
+  
+| Item          | Cost ($) | Carbs | Vitamins | Protein |
+|---------------|----------|-------|----------|---------|
+| Burger        | $50      | 1     | 3        | 3       |
+| Kale Salad    | $20      | 2     | 4        | 1       |
+| Dietary Needs |          | 8     | 18       | 9       |
+
+- **Decision-Making:**
+  - Determine quantities of burgers and salads to minimize costs while meeting dietary needs.
+
+#### Graphical Representation
+- **Feasible Region:**
+  - Graph depicts the decision variables (Kale Salad and Burger) constrained by dietary requirements.
+  - Non-negativity constraints ensure that negative quantities of food are not feasible.
+
+---
+
+### Constructing the Feasible Region
+- **Graphical Constraints:**
+  - Visual representation includes constraint lines for carbs, vitamins, and proteins, forming the feasible region.
+  
+![Constructing Feasible Region](insert-feasible-region-graph)
+
+- **Iso-Cost Line:**
+  - Lines representing the same cost, indicating combinations of burgers and salads at that price level.
+  
+---
+
+### Optimal Solution
+- **Budget Constraint:**
+  - Given an assumption of $300 budget, the optimal solution found:
+  - **2 Burgers + 3 Kale Salads = Total Cost $160.**
+
+![Optimal Solution Graph](insert-optimal-solution-graph)
+
+---
+
+### Key Concepts Discussed
+1. **Redundancy in Constraints:**
+   - Certain constraints may be unnecessary for finding the solution (e.g., vitamins in this example).
+   
+2. **Infeasibility:**
+   - If budget constraints were adjusted to $100, no feasible solutions would exist.
+
+3. **Multiple Solutions & Additional Constraints:**
+   - Different configurations can yield the same optimal results.
+   - Real-world problems often necessitate adding multiple constraints and possibly a second objective.
+
+---
+
+### Conclusion
+- Real-world optimization problems require careful consideration of constraints to find feasible and optimal solutions. Understanding the mechanics behind Solver helps in constructing these models effectively. The lunch planning example illustrates these principles concretely, combining cost minimization with dietary needs.
+
+[End of Lecture Notes]
+### Lecture Summary: Diet Optimization with Excel Solver
+
+#### Key Points:
+1. **Optimization Objective**:
+   - The goal is to satisfy dietary needs (carbs, vitamins, protein) at the lowest possible cost. 
+
+2. **Example Scenario**:
+   - The two food options are Burgers and Kale Salads.
+   - **Costs**: 
+     - Burger: $50
+     - Kale Salad: $20
+   - **Nutritional Information**:
+     - **Carbs**: Burger (1), Kale Salad (2)
+     - **Vitamins**: Burger (3), Kale Salad (4)
+     - **Protein**: Burger (3), Kale Salad (1)
+
+3. **Feasibility and Solution Space**:
+   - The **feasible region** is depicted graphically, showing all combinations of Burgers and Kale Salads that meet dietary constraints.
+   - The **optimal solution** found is 2 Burgers and 3 Kale Salads for a total cost of $160.
+
+#### Graphical Representation:
+- The x-y plot displays the feasible region bounded by dietary constraints.
+- An optimal point is highlighted that minimizes cost while fulfilling nutritional needs.
+
+#### Sensitivity Analysis:
+1. **Impact of Price Changes**:
+   - If the price of Burgers increases to $60, the optimal purchasing strategy may change.
+   - Under $200 budget, you could still afford a varying number of Kale Salads.
+   - A visual representation indicates how the objective function shifts with changing costs.
+
+2. **Allowable Increase/Decrease**:
+   - For the Burger price, the allowable increase is $10, while the allowable decrease is $40.
+   - Beyond these bounds, the optimal solution changes significantly.
+
+3. **Shadow Price**:
+   - Represents how much the objective function value would change if a constraint is relaxed (e.g., increasing carb requirements).
+   - Example: Increasing the carb requirement by 1 unit would add $2 to the cost, valid up to specific limits.
+
+#### Case Studies:
+- **Increasing Nutritional Requirements**:
+   - Raising the carb requirement from 8 to 9 results in a small cost increase.
+   - If increased to 18, costs rise significantly ($20 increase in optimal cost).
+
+- **Redundant Constraints**:
+   - Instances where constraints do not impact the feasible region (e.g., vitamin requirement may become irrelevant) need careful analysis, as re-running the optimization model may be necessary following changes.
+
+### Visual Descriptions:
+- Graphical plots visualize the interaction of burger and kale salad combinations against cost and nutrient requirements.
+- Highlight shifts in the feasible region as prices and requirements change, demonstrating the principles of optimization in real-time scenarios.
+
+### Conclusion:
+This lecture emphasizes the iterative nature of optimization in diet planning, demonstrating how Excel can be a powerful tool for managing constraints and costs dynamically. The importance of sensitivity analysis and understanding shadow prices is critical for informed decision-making in resource allocation.
+### Lecture Summary on Linear Programming and Optimization with Solver
+
+#### Key Concepts in Linear Programming:
+- **Objective Function**: Represents what needs to be maximized or minimized in linear programming (e.g., cost, profit).
+- **Constraints**: Conditions that must be satisfied within the optimization problem (e.g., resource availability).
+- **Shadow Price**: Indicates the change in the objective function value from increasing the resource availability by one unit.
+
+#### Example Scenario:
+- **Decision Variables**: 
+  - Burger: Cost $50, Carbs 1, Vitamins 3, Protein 3
+  - Kale: Cost $20, Carbs 2, Vitamins 4, Protein 1
+- **Resource Constraints**:
+  - Total Carbs: Limited to 8
+  - Total Vitamins: Limited to 18
+  - Total Protein: Limited to 9
+- **Visual Representation**: The example uses a graph with axes representing quantities of Burger and Kale, highlighting the constraints and indicating a redundant Vitamins constraint which can be removed without altering the solution. 
+
+#### Analytical Techniques:
+- **Sensitivity Analysis**: Evaluates how changes in model parameters affect the outcome. Key elements analyzed include:
+  - **Reduced Cost**: The cost benefit of increasing decision variables.
+  - **Allowable Increase/Decrease**: Determines how much a constraint or parameter can change before the solution changes.
+  
+#### Solver Configuration and Messages:
+- **Successful Optimization**: The ideal outcome where all constraints are satisfied, and an optimal solution is found.
+- **Common Issues**:
+  - **Scaling Issues**: Problems related to the size of the problem which might lead to max iteration limits.
+  - **Feasibility**: When no valid solution exists, often due to conflicting constraints.
+  - **Unboundedness**: When the objective cell values cannot converge to a realistic solution.
+
+#### Problems to Avoid:
+- **User Errors**: Check for any errors in the model, such as division by zero or incorrect data types.
+- **Optimization Errors**: These include failing to satisfy the linearity conditions and making sure all objective functions are linear.
+
+#### Key Properties of Linear Programming:
+- **Proportionality**: Each decision variable directly influences the outcome proportionally.
+- **Additivity**: The contributions from different variables combine additively.
+- **Divisibility**: Possible to use fractional amounts, not just integers.
+
+#### Course Objectives:
+- **Analytics in Business**: Formulating business problems into mathematical models.
+- **Critical Understanding**: Encouraging scrutiny of the models used in decision-making.
+- **Practical Skills**: Learn the tools necessary for modeling and analyze their applicability.
+
+#### Class Structure:
+- **Attendance and Participation (5%)**: Emphasizes the importance of engagement.
+- **Homework (75%)**: Collaborative assignments aimed at reinforcing learning, with allowances for group work.
+
+### Conclusion:
+This class aims to equip students with practical linear programming skills and analytical tools while instilling a critical perspective on the utility and limitations of such models in real-world business scenarios.
+### Summary of Lecture Slides
+
+#### Group Work and Homework
+- **Group Collaboration**: Students are allowed to work in groups of up to 3 for Homework 3, which accounts for 25% of the grade.
+- **Submission**: All assignments must be submitted via Canvas by the respective group. Collaboration is welcome with students from either section of the course.
+
+#### Pop Quizzes
+- **Frequency and Weight**: Pop quizzes will constitute 20% of the overall grade.
+
+#### Lecture Format
+- **Structure**: 
+  1. **Interactive Example**: The lecture typically begins with working on a practical example together.
+  2. **Discussion Points**:
+     - Transitioning from a question to a modeling approach.
+     - Evaluating the usefulness of the chosen model.
+     - Understanding the underlying intuition as to why the model is effective.
+
+- **Breaks**: There will be approximately a 5-minute break halfway through each class.
+
+- **Engagement**: Students are encouraged to raise their hands with questions or comments, as it is likely others share the same inquiries.
+
+#### Resources
+- **Post-Class Materials**: After each class, slides and Excel/R files containing solutions will be made available.
+- **Class Recordings**: Classes will be recorded, and recordings will be shared with students post-lecture.
+
+#### Final Note
+- **Next Steps**: A reminder for students to register their groups for any collaborative assignments or activities. 
+
+### Visual Concepts
+- **Slide Design**: The slides likely include a mix of text and bullet points summarizing key topics, alongside visuals such as diagrams illustrating the process of modeling, infographics depicting group collaboration guidelines, or charts showing the grading distribution to enhance understanding of the content. 
+
+Overall, the focus is on both collaborative learning and interactive participation to engage with the course material effectively.
+
+
+### CPSC_1710_Week_0.pdf
+### Lecture Summary: CPSC 1710 / MGT 695 - Introduction to AI Applications
+
+#### Instructor: Dr. Xiuye (Sue) Chen
+**Date: Week 0, 2025**  
+---
+#### Welcome and Introduction
+- Emphasized the theme of imagination and reality through the quote by Pablo Picasso: “Everything you can imagine is real.”
+- Introduced a whimsical connection to AI with a pop culture reference: Tom Riddle's diary as the “original ChatGPT.”
+
+#### Key Themes in AI and Harry Potter
+- Visuals included magical artifacts from the Harry Potter series, illustrating parallels between magic and advanced technology.
+- **Magical Concepts vs. Current Technologies:**
+  - **Instantaneous Communication** → Real-time messaging/video calls
+  - **Magical Creatures** → AI-driven robotics and virtual assistants
+  - **Zonko's Joke Shop** → Deepfake technology as a modern "polyjuice potion."
+  - **Room of Requirement** → Smart environments/IoT
+  - **Spellcasting** → Voice-activated controls
+  - **Marauder's Map** → GPS tracking
+  - **Automated Quills** → Natural Language Processing (NLP)
+  - **Holograms/Portraits** → Holographic displays and AI avatars
+  - **Sorting Hat** → AI-driven personality assessments
+
+#### Technology Insight
+- Quote from Arthur C. Clarke: “Any sufficiently advanced technology is indistinguishable from magic,” emphasizing AI's magical-like capabilities.
+
+---
+#### The State of AI
+- Discussion of historical and contemporary advancements in AI, notably:
+  - **Turing Test (1950)**: Proposed by Alan Turing, a foundational concept in AI, assessing machine intelligence.
+  - **Generative Adversarial Networks (GANs)** – Introduced by Goodfellow et al. in 2014.
+  - **StyleGAN** – Improved image generation techniques in 2019.
+  
+Visual examples featured image generation techniques and their evolution, showcasing the advancements in AI’s ability to create and manipulate visuals.
+  
+---
+#### Text-to-Image Generation
+- Highlighted major AI models:
+  - **DALL·E (2021)**: Described as a pivotal advancement in text-to-image generation.
+  - Displayed examples such as the haunting portrait created using AI techniques and the progress to generate more complex scenarios, e.g., “A portrait of a woman holding a wilted rose.”
+
+#### AI in Literature
+- Mentioned Rie Kudan's use of AI-generated text in her award-winning book, showcasing the integration of AI into creative writing.
+
+#### Future Directions of AI
+- Introduced *Sora* (OpenAI, 2024), a new frontier in AI that creates video from text prompts, illustrating significant advancements in AI capabilities (e.g., video rendering based on imaginative inputs).
+
+#### Challenges and Limitations
+- Highlighted that AI can "hallucinate" or make errors, providing an example of a nonsensical answer about the number of 'r's in "strawberry," demonstrating the limitations of Current LLMs (Large Language Models).
+
+#### Conclusion
+- The lecture effectively blends the enchantment of fictional magic with the reality of technological advancements in AI, piquing student interest in exploring AI applications across various fields. 
+
+This initial introduction sets the stage for deeper exploration into AI’s implications and applications throughout the course.
+## Summary of Lecture Slides for CPSC 1710 / MGT 695: Introduction to AI Applications at Yale University (2025)
+
+### Overview
+The lecture series focuses on AI applications, developments in AI mathematics and coding, and introduces foundational concepts in artificial intelligence.
+
+### AI Achievements
+- **DeepMind's Advancements**:
+  - **AlphaProof** and **AlphaGeometry 2** have solved four out of six problems at the International Mathematical Olympiad (IMO) 2024, achieving silver medalist standards for the first time.
+  - **Informal proofs** via large language models (LLMs) scored gold-level at IMO 2025.
+  - Links provided lead to reputable sources of this information.
+
+### Course Introduction
+- **Purpose and Motivation**:
+  - Engagement with AI is heightened, prompting a closer examination of participants' motivations for taking the course, reflected in a creative song titled "Why are you here?" by Suno, highlighting themes of curiosity, societal trends, and personal goals in AI.
+
+### Course Objectives
+Participants will learn to:
+- Grasp core AI concepts and machine learning principles.
+- Utilize AI methods for text, image, and data analysis.
+- Develop and refine machine learning models.
+- Apply AI tools effectively while ensuring personal grasp of techniques.
+- Understand the ethical and social implications of AI technologies.
+- Implement learned concepts in a final project addressing personal interests.
+
+### Course Resources and Textbooks
+- Several resources provided for in-depth understanding of AI:
+  - **MOOC**: Course material from Fast.ai.
+  - **Book Links**: Fastbook for deep learning and code base resources.
+  - Recommended traditional textbooks cover both practical and theoretical aspects of machine learning.
+  - **Prerequisites for the course**: Basic coding skills and high school-level math are required, with references to CS50 for foundational coding practices.
+
+### Mathematics in AI
+- **L1 and L2 Norms**: Introduced as fundamental mathematical concepts necessary for understanding machine learning algorithms, presented through visual representations in one-dimensional space.
+
+### Visuals and Engagement
+- The slide deck incorporates engaging visuals and diagrams for better comprehension, alongside practical examples.
+- A participatory element encourages audience interaction regarding their relationship with AI.
+
+### Conclusion
+- The slides collectively emphasize the rise of AI capabilities demonstrated in competitive environments, the necessity of coding in the era of AI, and systematic preparation for engaging with advanced AI applications. The groundwork establishes both theoretical and practical skills valuable for future applications of AI technology. 
+
+### Visual Description
+While specific visuals aren't detailed, they likely include charts illustrating AI achievements, infographics of course objectives, diagrams for mathematical concepts, and engaging designs for the song lyrics that reflect the course's thematic questions.
+
+---
+
+This summary encapsulates the core themes and resources highlighted in the Yale University lecture on AI applications, providing insights into the course structure and contemporary AI achievements.
+**Lecture Summary: Yale University – CPSC 1710 / MGT 695 (2025)**
+
+### Key Quotes:
+- Albert Einstein emphasizes the relationship between logic and imagination in understanding and applying mathematics, paralleling the abstract nature of mathematical concepts to poetry.
+
+### Course Overview:
+- **CPSC 1710 / MGT 695** focuses on the intersection of computational thinking, mathematics, and their applications in artificial intelligence, particularly deep learning.
+- **Textbook Recommendation**: Michael Nielsen’s concepts can enhance understanding but are not mandatory.
+
+### Prerequisites:
+- Knowledge in introductory coding and high school math is required.
+- Successful completion of CS50, which is an inclusive introductory course with over 4 million enrollees.
+
+### Fundamental Concepts:
+- Basic linear equation: \( y = wx + b \) illustrating concepts of weights and biases in machine learning.
+
+### Coding Prerequisite Examples:
+1. **Gradebook Management**: Ensuring final grades stay between 0 to 100.
+2. **Espresso Machine Safeguards**: Constraints on espresso shots from -3 to 4.
+3. **Gym Occupancy**: Maintaining valid occupancy numbers between 0 to 300.
+
+#### Pseudo Code Examples for Range Clipping:
+- Ensuring variables remain within specified limits through condition checks. Code and multiple-choice options provided for a practice problem on clamping values.
+
+### Tools and AI Integration:
+- **Jupyter Notebook** for coding practice.
+- An introduction to Yale's Clarity platform featuring an AI chatbot powered by ChatGPT-4, limited to the Yale community for educational use without external data retention.
+
+### Academic Integrity:
+- Emphasis on authentic learning and personal contribution to coding projects. Clear guidelines on the appropriate use of AI assistance and crediting when used are outlined.
+
+### Assignments & Grading Structure:
+- Focus on learning rather than coding syntax. Assessments include:
+  - **Quizzes (10%)**: In-class assessments.
+  - **Homework Assignments (35%)**: Primarily coding exercises conducted in Colab.
+  - **Midterm Exam (10%)**: Closed book, focused on core concepts.
+  - **Final Project (25%)**: Including proposal, progress report, presentation, and code.
+  - **Final Exam (25%)**: A conclusive closed-book assessment of concepts.
+- Bonus points for class participation.
+
+### Support Structure:
+- Teaching fellows, online forums, and hands-on lab sessions for interactive learning.
+- Open door policy for communication with the instructor.
+
+### Weekly Schedule Overview:
+- **Weeks 0-1**: Introduction to Deep Learning
+- **Weeks 2-3**: Machine Learning Fundamentals
+- **Weeks 4-5**: Language Models
+- **Week 6**: Midterm Examination
+- **Weeks 7-8**: Computer Vision
+- **Weeks 9-10**: Foundation Models and Generative AI
+- **Weeks 11-12**: AI Applications and Ethics, featuring guest lectures
+- **Week 13**: Final Project Presentations
+- **Week 14**: Final Examination
+
+### Lab Projects:
+- Topics include practical applications such as text-to-speech, basic text generation models, and visual processing tasks.
+
+This course aims not only to teach technical skills but to inspire creativity and a thorough understanding of artificial intelligence and its ethical implications.
+### Summary of the RAG (Retrieval-Augmented Generation) Final Project Workshop
+
+**Key Points:**
+
+- **Introduction to RAG**: 
+  - RAG integrates retrieval mechanisms with natural language generation, allowing models to pull relevant information from external data sources to enhance generated responses.
+  - It leverages large language models (LLMs) in conjunction with a retrieval component to access a diverse knowledge base, improving the accuracy and relevance of generated content.
+
+- **Workshop Objectives**:
+  - Participants aim to apply RAG techniques in their final projects by designing systems that can generate coherent responses based on retrieved information.
+  - Emphasis on practical implementation, including the construction of training pipelines and evaluation metrics.
+
+- **Components of RAG**:
+  - **Retrieval System**: A module responsible for fetching relevant documents or information based on a user query.
+  - **Generation System**: A language model that produces responses using both the input query and the retrieved documents.
+
+- **Implementation Steps**:
+  1. Define the project scope and objectives.
+  2. Select appropriate datasets for training and testing retrieval and generation components.
+  3. Develop the retrieval algorithm (e.g., BM25, Dense Retrieval).
+  4. Fine-tune the generative model using the collected data.
+  5. Evaluate the model's performance using established metrics (e.g., Rouge, BLEU).
+
+- **Examples**:
+  - A chatbot capable of answering customer service inquiries by accessing a knowledge base of FAQs and manuals.
+  - An educational tool that generates summaries of articles by retrieving key points from multiple academic papers.
+
+- **Visual Descriptions**:
+  - **Architecture Diagram**: A visual representation showcasing how the retrieval system and generation system interact. It typically features arrows indicating the flow of data from a user query to the retrieval module, then to the generative model, and finally outputs the generated response.
+  - **Flowchart**: Illustrates the workflow of a RAG system, capturing steps from user input to the final response, emphasizing integration points between retrieval and generation.
+
+- **Tips for Success**:
+  - Focus on data quality in the retrieval phase, as this heavily influences the relevance of the generated output.
+  - Experiment with different configurations and hyperparameters for both the retrieval and generative models.
+  - Conduct user studies or A/B testing to assess the effectiveness and reception of the generated content.
+
+**Conclusion**:
+The RAG Final Project Workshop provides a practical framework for students to enhance their understanding of integrating retrieval and generation techniques, equipping them with skills to create advanced AI applications. The combination of theoretical knowledge and hands-on experience is key to mastering RAG methodologies.
