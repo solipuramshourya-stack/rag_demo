@@ -8,7 +8,7 @@ from langchain.chains import RetrievalQA
 from dotenv import load_dotenv
 import os
 
-# Load your API key
+# Load your API key from .env file
 load_dotenv()
 OPENAI_KEY = os.getenv("OPENAI_API_KEY")
 
